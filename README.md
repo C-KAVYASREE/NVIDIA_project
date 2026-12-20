@@ -1,5 +1,5 @@
 # NVIDIA_project
-An intelligent waste segregation and recycling assistant built with **retrieval-augmented generation (RAG)** and a local large language model.
+**AIM** An intelligent waste segregation and recycling assistant built with **retrieval-augmented generation (RAG)** and a local large language model.
 
 ## About
 Many people are unsure where everyday items belong. Batteries, old phones, and medicines are easy to get wrong, and disposal rules vary between cities. EcoGuide AI provides clear, source-linked waste disposal guidance so users can sort items accurately and transparently.
